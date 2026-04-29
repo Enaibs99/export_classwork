@@ -2,3 +2,5 @@
 function message() {
     console.log("Welcome to today's class, Tejiri Enaibe!");
 }
+
+module.exports = message;
